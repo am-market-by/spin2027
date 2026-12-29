@@ -222,8 +222,8 @@ src="https://www.facebook.com/tr?id=1516614740564897&ev=PageView&noscript=1"
     <div class="container">
       <div class="spin-shell">
         <div class="spin-topline">✦ праздничная акция · 2027 · AM BY ✦</div>
-        <h2 class="spin-title">НОВОГОДНИЙ <span>SPIN 2027</span></h2>
-        <p class="spin-subtitle">Крути колесо и получи дополнительную скидку на любой iPhone из каталога AM BY.</p>
+        <h2 class="spin-title">НОВОГОДНИЙ <br><span>SPIN 2027</span></h2>
+        <p class="spin-subtitle">Крути колесо и получи скидку на любой iPhone 💝</p>
         <div class="spin-layout">
           <div class="wheel-wrap" aria-label="Колесо скидок">
             <div class="wheel-pointer"></div>
@@ -235,7 +235,7 @@ src="https://www.facebook.com/tr?id=1516614740564897&ev=PageView&noscript=1"
           <div class="spin-side">
             <div class="spin-prize-list"><span>5%</span><span>10%</span><span>15%</span><span>20%</span><span>30%</span><span>35%</span></div>
             <button class="spin-button" id="spinButton" type="button">🎁 КРУТИТЬ КОЛЕСО</button>
-            <p class="spin-hint" id="spinHint">Одна попытка на этом браузере. Результат сохранится при повторном посещении.</p>
+            <p class="spin-hint" id="spinHint">Одна попытка. Результат сохранится при повторном посещении.</p>
           </div>
         </div>
         <div class="spin-result" id="spinResult" aria-live="polite">
@@ -620,7 +620,7 @@ function applySpinResult(result,animate=false){
   document.getElementById('catalogPromoText').textContent=promoCode;
   document.getElementById('spinButton').disabled=true;
   document.getElementById('spinButton').textContent='✓ ВАША СКИДКА ПОЛУЧЕНА';
-  document.getElementById('spinHint').textContent='Ваш результат сохранён в этом браузере. Каталог уже пересчитан.';
+  document.getElementById('spinHint').textContent='Ваш результат сохранён. Каталог уже пересчитан.';
   cards.forEach(card=>{
     const active=card.querySelector('.memory button.active')||card.querySelector('.memory button');
     if(active)updateCardPrice(card,active,false);
